@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FarmSense — Smart Farming &amp; AI Crop Protection (English / తెలుగు)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">🌱</div>
+        <div>
+          <h1>FarmSense</h1>
+          <span class="badge">AI + IoT | తెలుగు</span>
+        </div>
+      </div>
+
+      <!-- Language Selector -->
+      <div class="lang-box">
+        <label>🌐 Voice &amp; Language / భాష:</label>
+        <select id="lang-select">
+          <option value="te-IN">తెలుగు (Telugu + English)</option>
+          <option value="en-IN">English</option>
+        </select>
+      </div>
+
+      <nav class="nav-menu" id="nav-menu">
+        <button class="nav-item active" data-tab="home">
+          <span>🏠</span> <div>Home Page<small>హోమ్ పేజీ</small></div>
+        </button>
+        <button class="nav-item" data-tab="login">
+          <span>🔐</span> <div>Login &amp; Register<small>లాగిన్ &amp; రిజిస్టర్ (OTP)</small></div>
+        </button>
+        <button class="nav-item" data-tab="farmer">
+          <span>👨‍🌾</span> <div>Farmer Dashboard<small>రైతు డాష్‌బోర్డ్</small></div>
+        </button>
+        <button class="nav-item" data-tab="disease">
+          <span>🔬</span> <div>Crop Disease AI<small>పంట వ్యాధి నిర్ధారణ</small></div>
+        </button>
+        <button class="nav-item" data-tab="pest">
+          <span>🐛</span> <div>Pest Detection<small>పురుగుల గుర్తింపు</small></div>
+        </button>
+        <button class="nav-item" data-tab="irrigation">
+          <span>💧</span> <div>Irrigation Advisory<small>నీటిపారుదల సలహా</small></div>
+        </button>
+        <button class="nav-item" data-tab="weather">
+          <span>⛅</span> <div>Weather Info<small>వాతావరణ సమాచారం</small></div>
+        </button>
+        <button class="nav-item" data-tab="stores">
+          <span>🏪</span> <div>Nearby Stores &amp; Big Bazaar<small>సమీప దుకాణాలు &amp; బజార్</small></div>
+        </button>
+        <button class="nav-item" data-tab="reports">
+          <span>📄</span> <div>History &amp; Reports<small>చరిత్ర &amp; నివేదికలు</small></div>
+        </button>
+        <button class="nav-item" data-tab="admin">
+          <span>🛡️</span> <div>Admin / Partner Portals<small>అడ్మిన్ / బిగ్ బజార్ / స్టోర్స్</small></div>
+        </button>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h2 id="page-title">Home Page / హోమ్ పేజీ</h2>
+          <p class="subtitle">Early detection of crop diseases, pests &amp; smart irrigation for Andhra Pradesh farmers | ఆంధ్రప్రదేశ్ రైతుల కోసం స్మార్ట్ వ్యవసాయం</p>
+        </div>
+        <div class="topbar-actions">
+          <div class="role-pill" id="active-role-pill">👤 Guest / అతిథి</div>
+          <button id="bob-toggle-btn" class="btn btn-primary">🤖 Ask AI Bob / AI బాబ్</button>
+        </div>
+      </header>
+
+      <!-- 1. HOME PAGE -->
+      <section id="tab-home" class="tab-panel active">
+        <div class="hero-card">
+          <div class="hero-text">
+            <span class="tag">Hackathon Solution | హ్యాకథాన్ ప్రాజెక్ట్</span>
+            <h1>Protect Your Harvest Before Damage Begins<br/><small>నష్టం జరగకముందే మీ పంటను కాపాడుకోండి</small></h1>
+            <p>
+              Crop diseases, pest attacks, and improper irrigation are often noticed only after they cause severe harvest loss.
+              FarmSense uses <strong>AI Vision, IoT Sensors, Telugu Voice Assistant (AI Bob)</strong>, and connects farmers directly to <strong>Big Bazaar &amp; Local Vegetable Stores</strong>.
+            </p>
+            <div class="hero-btns">
+              <button class="btn btn-primary" onclick="switchTab('login')">🔐 Farmer / Partner Login (OTP)</button>
+              <button class="btn btn-outline" onclick="speakText('నమస్కారం! ఫార్మ్ సెన్స్ స్మార్ట్ వ్యవసాయ యాప్‌కు స్వాగతం. మీ పంట వ్యాధులు, పురుగులు మరియు నీటిపారుదల సలహాలను ఇక్కడ పొందవచ్చు.')">🔊 Listen in Telugu / తెలుగులో వినండి</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="kpi-grid" style="margin-top: 20px;">
+          <div class="kpi-card">
+            <div class="kpi-header"><span>26 AP Districts</span><span>📍</span></div>
+            <div class="kpi-value">100%</div>
+            <div class="kpi-meta good">ఆంధ్రప్రదేశ్ అన్ని జిల్లాలు</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-header"><span>AI Disease &amp; Pest</span><span>🔬</span></div>
+            <div class="kpi-value">96.4%</div>
+            <div class="kpi-meta good">త్వరిత వ్యాధి గుర్తింపు</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-header"><span>Water Saved</span><span>💧</span></div>
+            <div class="kpi-value">32%</div>
+            <div class="kpi-meta good">స్మార్ట్ డ్రిప్ సలహా</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-header"><span>Direct Market</span><span>🏪</span></div>
+            <div class="kpi-value">Big Bazaar+</div>
+            <div class="kpi-meta good">సమీప కూరగాయల దుకాణాలు</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. FARMER & PARTNER OTP LOGIN -->
+      <section id="tab-login" class="tab-panel">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h3>Multi-Role OTP Login / బహుళ-పాత్ర OTP లాగిన్</h3>
+              <span class="tag">Verified Email + OTP</span>
+            </div>
+            <div class="form-group">
+              <label>Select Role / పాత్రను ఎంచుకోండి</label>
+              <select id="login-role">
+                <option value="farmer">👨‍🌾 Farmer (రైతు)</option>
+                <option value="admin">🛡️ Admin (అడ్మిన్)</option>
+                <option value="bigbazaar">🛒 Big Bazaar Partner (బిగ్ బజార్)</option>
+                <option value="localstore">🏪 Local Business / Vegetable Store (స్థానిక దుకాణం)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Andhra Pradesh District / జిల్లా (26 Districts)</label>
+              <select id="ap-district"></select>
+            </div>
+            <div class="form-group">
+              <label>Original Email / అసలు ఇమెయిల్</label>
+              <input type="email" id="login-email" placeholder="example@gmail.com" />
+            </div>
+            <div class="form-group">
+              <label>Mobile Number / ఫోన్ నంబర్ (10 digits)</label>
+              <input type="tel" id="login-phone" placeholder="9876543210" maxlength="10" />
+            </div>
+            <button id="send-otp-btn" class="btn btn-primary">📩 Send OTP / OTP పంపండి</button>
+
+            <div id="otp-box" class="otp-box" style="display:none; margin-top:16px;">
+              <label>Enter 4-Digit OTP / OTP నమోదు చేయండి <span id="demo-otp-hint" class="tag"></span></label>
+              <div style="display:flex; gap:10px; margin-top:8px;">
+                <input type="text" id="otp-input" placeholder="Enter OTP" maxlength="4" />
+                <button id="verify-otp-btn" class="btn btn-primary">✅ Verify &amp; Login</button>
+              </div>
+            </div>
+            <p id="login-msg" class="muted" style="margin-top:10px;"></p>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3>Role Portals Info / పాత్రల వివరాలు</h3>
+            </div>
+            <ul class="alert-list">
+              <li class="alert-item success"><strong>👨‍🌾 Farmer (రైతు):</strong> Crop health, disease/pest AI, irrigation &amp; sell ready crop to Big Bazaar / local stores.</li>
+              <li class="alert-item info"><strong>🛡️ Admin (అడ్మిన్):</strong> Manage all 26 AP districts, monitor disease outbreaks &amp; approve stores.</li>
+              <li class="alert-item warning"><strong>🛒 Big Bazaar:</strong> View ready-to-harvest crops from farmers and place bulk procurement orders.</li>
+              <li class="alert-item info"><strong>🏪 Local Business / Publishers Store:</strong> Connect with nearby farmers for fresh vegetables &amp; agro supplies.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. FARMER DASHBOARD -->
+      <section id="tab-farmer" class="tab-panel">
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-header"><span>Soil Moisture / తేమ</span><span>💧</span></div>
+            <div class="kpi-value" id="kpi-moisture">64%</div>
+            <div class="kpi-meta good">Optimal / సరైనది</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-header"><span>Crop Stage / పంట దశ</span><span>🌾</span></div>
+            <div class="kpi-value">Ready / సిద్ధం</div>
+            <div class="kpi-meta good">Harvest in 3 days</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-header"><span>Pest Risk / పురుగుల ప్రమాదం</span><span>🐛</span></div>
+            <div class="kpi-value">Low / తక్కువ</div>
+            <div class="kpi-meta good">Safe / సురక్షితం</div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <h3>My Crop Ready for Sale / అమ్మకానికి సిద్ధంగా ఉన్న పంట</h3>
+            <button class="btn btn-primary btn-sm" onclick="switchTab('stores')">🏪 Find Nearby Big Bazaar &amp; Stores</button>
+          </div>
+          <p class="muted">Select your ready crop in the <strong>Nearby Stores &amp; Big Bazaar</strong> tab to see exact buyer locations in your AP district.</p>
+        </div>
+      </section>
+
+      <!-- 4. CROP DISEASE DETECTION -->
+      <section id="tab-disease" class="tab-panel">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h3>Crop Disease Detection / పంట వ్యాధి నిర్ధారణ</h3>
+              <span class="tag">CNN AI</span>
+            </div>
+            <div class="upload-zone">
+              <div class="upload-icon">📸</div>
+              <p>Upload leaf photo / ఆకు ఫోటో అప్‌లోడ్ చేయండి</p>
+              <input type="file" id="leaf-input" accept="image/*" hidden />
+              <button class="btn btn-primary" onclick="document.getElementById('leaf-input').click()">Choose Image / ఫోటో ఎంచుకోండి</button>
+            </div>
+            <div class="preset-btns">
+              <button class="btn btn-outline btn-sm" onclick="runDiagnosis('blast')">🌾 Rice Leaf Blast (వరి ఆకు మచ్చ)</button>
+              <button class="btn btn-outline btn-sm" onclick="runDiagnosis('blight')">🍅 Tomato Early Blight (టమాటా తెగులు)</button>
+              <button class="btn btn-outline btn-sm" onclick="runDiagnosis('healthy')">✅ Healthy Crop (ఆరోగ్యకరమైన పంట)</button>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <h3>AI Report / AI నివేదిక</h3>
+              <button class="btn btn-outline btn-sm" onclick="speakDiagnosis()">🔊 Listen / వినండి</button>
+            </div>
+            <div id="diag-result" class="diag-result">
+              <p class="muted">Select a sample or upload a leaf image to get diagnosis in English &amp; Telugu.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. PEST DETECTION -->
+      <section id="tab-pest" class="tab-panel">
+        <div class="card">
+          <div class="card-header">
+            <h3>Pest Attack Detection / పురుగుల దాడి గుర్తింపు</h3>
+            <span class="tag warning">Early Warning</span>
+          </div>
+          <div class="preset-btns" style="margin-bottom:16px;">
+            <button class="btn btn-outline btn-sm" onclick="runPest('bph')">🦗 Brown Planthopper (సుడిదోమ)</button>
+            <button class="btn btn-outline btn-sm" onclick="runPest('bollworm')">🐛 Bollworm (పచ్చ పురుగు)</button>
+          </div>
+          <div id="pest-result" class="diag-result">
+            <p class="muted">Click a pest above to view symptoms and eco-friendly control measures in English &amp; Telugu.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. IRRIGATION ADVISORY -->
+      <section id="tab-irrigation" class="tab-panel">
+        <div class="card">
+          <div class="card-header">
+            <h3>Smart Irrigation Advisory / నీటిపారుదల సలహా</h3>
+            <span class="tag" id="pump-status-tag">Pump: STANDBY</span>
+          </div>
+          <p class="muted" style="margin-bottom:14px;">Automated drip recommendation based on soil moisture &amp; weather. / నేల తేమ మరియు వాతావరణం ఆధారంగా డ్రిప్ సలహా.</p>
+          <button id="manual-pump-btn" class="btn btn-primary">💧 Start Drip Irrigation / నీటిపారుదల ప్రారంభించండి</button>
+        </div>
+      </section>
+
+      <!-- 7. WEATHER INFO -->
+      <section id="tab-weather" class="tab-panel">
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-header"><span>Temperature / ఉష్ణోగ్రత</span><span>🌡️</span></div>
+            <div class="kpi-value">29°C</div>
+            <div class="kpi-meta good">Partly Cloudy / పాక్షిక మేఘావృతం</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-header"><span>Rain Chance / వర్షం అవకాశం</span><span>🌧️</span></div>
+            <div class="kpi-value">15%</div>
+            <div class="kpi-meta good">Safe for spraying / పిచికారీకి అనుకూలం</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-header"><span>Humidity / తేమ</span><span>💨</span></div>
+            <div class="kpi-value">62%</div>
+            <div class="kpi-meta good">Normal / సాధారణం</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. NEARBY STORES & BIG BAZAAR -->
+      <section id="tab-stores" class="tab-panel">
+        <div class="card">
+          <div class="card-header">
+            <h3>Nearby Big Bazaar, Vegetable Stores &amp; Publishers / సమీప బిగ్ బజార్ &amp; దుకాణాలు</h3>
+            <span class="tag">Post-Harvest Buyer Finder</span>
+          </div>
+          <div class="grid-2" style="margin-bottom:18px;">
+            <div class="form-group">
+              <label>Select Ready Crop / సిద్ధంగా ఉన్న పంట</label>
+              <select id="store-crop-select">
+                <option value="paddy">🌾 Paddy (వరి)</option>
+                <option value="tomato">🍅 Tomato (టమాటా)</option>
+                <option value="chilli">🌶️ Chilli (మిర్చి)</option>
+                <option value="vegetables">🥬 Fresh Vegetables (కూరగాయలు)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Your AP District / మీ జిల్లా</label>
+              <select id="store-district-select"></select>
+            </div>
+          </div>
+          <button id="find-stores-btn" class="btn btn-primary" style="margin-bottom:18px;">📍 Find Nearby Buyers / సమీప కొనుగోలుదారులను చూడండి</button>
+          <div id="stores-list" class="kpi-grid"></div>
+        </div>
+      </section>
+
+      <!-- 9. HISTORY & REPORTS -->
+      <section id="tab-reports" class="tab-panel">
+        <div class="card">
+          <div class="card-header">
+            <h3>History &amp; Reports / చరిత్ర &amp; నివేదికలు</h3>
+          </div>
+          <table class="market-table">
+            <thead>
+              <tr><th>Date / తేదీ</th><th>Type / రకం</th><th>Result / ఫలితం</th><th>Action / చర్య</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>2026-12-20</td><td>Disease Scan</td><td>Rice Leaf Blast (96%)</td><td>Tricyclazole Sprayed</td></tr>
+              <tr><td>2026-12-19</td><td>Irrigation</td><td>Zone A Drip (1,200 L)</td><td>Completed</td></tr>
+              <tr><td>2026-12-18</td><td>Market</td><td>Paddy @ ₹2,420/qtl</td><td>Listed to Big Bazaar</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 10. ADMIN & PARTNER PORTALS -->
+      <section id="tab-admin" class="tab-panel">
+        <div class="card">
+          <div class="card-header">
+            <h3>Admin, Big Bazaar &amp; Local Store Portals / అడ్మిన్ &amp; భాగస్వామ్య పోర్టల్స్</h3>
+            <span class="tag" id="portal-role-badge">Switch Role via Login Tab</span>
+          </div>
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-header"><span>🛡️ Admin Portal</span></div>
+              <p class="muted">26 AP Districts Active • 142 Farmers Registered • 18 Disease Alerts</p>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-header"><span>🛒 Big Bazaar Portal</span></div>
+              <p class="muted">12 Bulk Crop Lots Available • Tomato &amp; Paddy Procurement Open</p>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-header"><span>🏪 Local Business &amp; Publishers</span></div>
+              <p class="muted">28 Vegetable Stores &amp; Agro Publishers Connected</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- AI BOB FLOATING ASSISTANT -->
+  <div id="ai-bob-panel" class="ai-bob-panel" style="display:none;">
+    <div class="ai-bob-header">
+      <span>🤖 AI Bob — Crop &amp; Store Search (తెలుగు / English)</span>
+      <button onclick="document.getElementById('ai-bob-panel').style.display='none'" class="btn btn-sm btn-outline">✖</button>
+    </div>
+    <div id="ai-bob-messages" class="ai-bob-messages">
+      <div class="bob-msg">నమస్కారం! నేను <strong>AI Bob</strong>. పంట పేరు లేదా వ్యాధి గురించి అడగండి (ఉదా: Tomato, Paddy, Big Bazaar).</div>
+    </div>
+    <div class="ai-bob-input">
+      <input type="text" id="bob-query" placeholder="Search crop, disease, or store..." />
+      <button id="bob-send-btn" class="btn btn-primary btn-sm">Send</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
